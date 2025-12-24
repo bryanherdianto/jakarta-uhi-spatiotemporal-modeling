@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "UHI_Centroids",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Year": 2013, "Mean_Temp": 31.042844772338867, "Std_Dev": 6.1239147186279297, "Hotspot_Threshold": 37.166759490966797, "Hotspot_Area_km2": 49.1634, "Centroid_X_UTM": 705870.34818584553, "Centroid_Y_UTM": -683640.90341595572, "Longitude": 106.86053121965057, "Latitude": -6.181616168091554 }, "geometry": { "type": "Point", "coordinates": [ 106.860531219650568, -6.181616168091554 ] } },
+{ "type": "Feature", "properties": { "Year": 2015, "Mean_Temp": 47.164772033691406, "Std_Dev": 3.5261776447296143, "Hotspot_Threshold": 50.690948486328125, "Hotspot_Area_km2": 66.1842, "Centroid_X_UTM": 706785.79305937071, "Centroid_Y_UTM": -688493.27735320514, "Longitude": 106.86895604945779, "Latitude": -6.225459450605503 }, "geometry": { "type": "Point", "coordinates": [ 106.868956049457793, -6.225459450605503 ] } },
+{ "type": "Feature", "properties": { "Year": 2017, "Mean_Temp": 35.012405395507812, "Std_Dev": 9.0985088348388672, "Hotspot_Threshold": 44.110916137695312, "Hotspot_Area_km2": 38.4048, "Centroid_X_UTM": 702813.32114735653, "Centroid_Y_UTM": -694761.8447694038, "Longitude": 106.83326242269393, "Latitude": -6.2822630505437997 }, "geometry": { "type": "Point", "coordinates": [ 106.833262422693934, -6.2822630505438 ] } },
+{ "type": "Feature", "properties": { "Year": 2019, "Mean_Temp": 44.714275360107422, "Std_Dev": 2.7357265949249268, "Hotspot_Threshold": 47.450000762939453, "Hotspot_Area_km2": 75.4515, "Centroid_X_UTM": 705478.54678833426, "Centroid_Y_UTM": -689035.16693505098, "Longitude": 106.85716244204164, "Latitude": -6.2304006159699155 }, "geometry": { "type": "Point", "coordinates": [ 106.857162442041641, -6.230400615969915 ] } },
+{ "type": "Feature", "properties": { "Year": 2021, "Mean_Temp": 37.829952239990234, "Std_Dev": 5.5998573303222656, "Hotspot_Threshold": 43.4298095703125, "Hotspot_Area_km2": 63.0846, "Centroid_X_UTM": 709949.69055839302, "Centroid_Y_UTM": -685984.25300311006, "Longitude": 106.89745989873219, "Latitude": -6.2026727211041965 }, "geometry": { "type": "Point", "coordinates": [ 106.897459898732194, -6.202672721104197 ] } },
+{ "type": "Feature", "properties": { "Year": 2023, "Mean_Temp": 43.421489715576172, "Std_Dev": 3.5747368335723877, "Hotspot_Threshold": 46.996227264404297, "Hotspot_Area_km2": 73.2492, "Centroid_X_UTM": 703668.52902147733, "Centroid_Y_UTM": -687436.82017004967, "Longitude": 106.84075853040612, "Latitude": -6.2160064244301356 }, "geometry": { "type": "Point", "coordinates": [ 106.84075853040612, -6.216006424430136 ] } }
+]
+}

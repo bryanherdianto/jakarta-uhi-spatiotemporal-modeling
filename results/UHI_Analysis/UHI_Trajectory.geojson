@@ -1,0 +1,12 @@
+{
+"type": "FeatureCollection",
+"name": "UHI_Trajectory",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "From_Year": 2013, "To_Year": 2015 }, "geometry": { "type": "LineString", "coordinates": [ [ 106.860531219650568, -6.181616168091554 ], [ 106.868956049457793, -6.225459450605503 ] ] } },
+{ "type": "Feature", "properties": { "From_Year": 2015, "To_Year": 2017 }, "geometry": { "type": "LineString", "coordinates": [ [ 106.868956049457793, -6.225459450605503 ], [ 106.833262422693934, -6.2822630505438 ] ] } },
+{ "type": "Feature", "properties": { "From_Year": 2017, "To_Year": 2019 }, "geometry": { "type": "LineString", "coordinates": [ [ 106.833262422693934, -6.2822630505438 ], [ 106.857162442041641, -6.230400615969915 ] ] } },
+{ "type": "Feature", "properties": { "From_Year": 2019, "To_Year": 2021 }, "geometry": { "type": "LineString", "coordinates": [ [ 106.857162442041641, -6.230400615969915 ], [ 106.897459898732194, -6.202672721104197 ] ] } },
+{ "type": "Feature", "properties": { "From_Year": 2021, "To_Year": 2023 }, "geometry": { "type": "LineString", "coordinates": [ [ 106.897459898732194, -6.202672721104197 ], [ 106.84075853040612, -6.216006424430136 ] ] } }
+]
+}
